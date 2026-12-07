@@ -1,0 +1,6 @@
+{
+  "name": "Cloud Computing Practical Journal",
+  "description": "An Interactive Collection of Cloud Computing Experiments and Activities across 11 structured practicals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
